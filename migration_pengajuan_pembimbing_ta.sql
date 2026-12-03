@@ -1,0 +1,15 @@
+ALTER TABLE pengajuan_pembimbing_ta
+    MODIFY email VARCHAR(100) NULL,
+    MODIFY no_hp VARCHAR(20) NULL,
+    MODIFY judul_ta TEXT NULL,
+    DROP COLUMN berkas_draf_proposal,
+    DROP COLUMN pilihan_pembimbing_1,
+    DROP COLUMN pilihan_pembimbing_2,
+    ADD COLUMN ipk DECIMAL(3,2) NULL,
+    ADD COLUMN transkrip_nilai VARCHAR(255) NULL,
+    ADD COLUMN krp VARCHAR(255) NULL,
+    ADD COLUMN sertif_kkl VARCHAR(255) NULL,
+    ADD COLUMN sertifikat_kp VARCHAR(255) NULL,
+    ADD COLUMN sertif_ilmiah TEXT NULL,
+    ADD COLUMN bidang_kbk VARCHAR(255) NULL,
+    ADD COLUMN sinopsis VARCHAR(255) NULL;

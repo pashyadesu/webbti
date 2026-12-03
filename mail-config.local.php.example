@@ -1,0 +1,10 @@
+<?php
+return [
+    'smtp_host' => 'smtp.gmail.com',
+    'smtp_port' => 587,
+    'smtp_username' => 'adminfti@upnyk.ac.id',
+    'smtp_password' => '',
+    'from_email' => 'adminfti@upnyk.ac.id',
+    'from_name' => 'Teknik Industri UPN Veteran Yogyakarta',
+    'base_url' => 'http://localhost/ti-web-sarjana'
+];
